@@ -1,0 +1,8 @@
+Process,Arrival,Burst
+P1,1,4
+P2,2,2
+P3,3,5
+P4,5,1
+P5,1,7
+P6,10,3
+P7,5,8

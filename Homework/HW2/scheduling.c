@@ -1,8 +1,8 @@
 /*
 *
-* Name:
-* Date:
-* Description:
+* Name: Jesse Llewellyn
+* Date: 4-15-26
+* Description: This scheduling program takes in a command line argument of a .csv file. It parses the file into processes and then performs 4 process scheduling alrogirthms on them and outputs * TAT and Waiting Time of every process as well as the proper execution order and average TAT/Waiting Time for each different algorithm.
 *
 */
 
